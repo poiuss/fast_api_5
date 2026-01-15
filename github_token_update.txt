@@ -1,0 +1,6 @@
+
+[GitHub 토큰 갱신 기록 - Windows]
+
+- Personal Access Token(Classic) 재발급
+- Windows 로컬 VS Code 환경
+- git push 인증 정상 확인
